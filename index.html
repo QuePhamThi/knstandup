@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>KNStandup — Hỗ trợ</title>
+<meta name="description" content="KNStandup nhắc bạn đứng dậy và vận động nhẹ sau mỗi khoảng thời gian ngồi lâu.">
+<link rel="icon" href="icon.png">
+<style>
+  :root { --bg:#F7F8FA; --card:#FFFFFF; --primary:#1C7655; --accent:#35B88A; --soft:#E7F6F0; --text:#20252B; --muted:#5F6873; }
+  @media (prefers-color-scheme: dark) { :root { --bg:#0E1013; --card:#1A1D22; --primary:#5BD6A9; --soft:#173129; --text:#F1F3F5; --muted:#9098A2; } }
+  * { box-sizing:border-box; }
+  body { margin:0; background:var(--bg); color:var(--text); font:17px/1.6 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; }
+  main { max-width:720px; margin:0 auto; padding:48px 20px 64px; }
+  header { display:flex; align-items:center; gap:18px; margin-bottom:28px; }
+  header img { width:84px; height:84px; border-radius:20px; }
+  h1 { margin:0; font-size:34px; line-height:1.15; }
+  .tag { margin:4px 0 0; color:var(--muted); }
+  section { background:var(--card); border-radius:20px; padding:22px 24px; margin:16px 0; }
+  h2 { font-size:20px; margin:0 0 10px; }
+  h3 { font-size:17px; margin:18px 0 4px; }
+  p, li { color:var(--text); }
+  .muted { color:var(--muted); font-size:15px; }
+  a { color:var(--primary); font-weight:600; }
+  .contact { background:var(--soft); }
+  footer { text-align:center; color:var(--muted); font-size:14px; margin-top:28px; }
+</style>
+</head>
+<body>
+<main>
+  <header>
+    <img src="icon.png" alt="Biểu tượng KNStandup">
+    <div>
+      <h1>KNStandup</h1>
+      <p class="tag">Ngồi ít hơn, vận động nhiều hơn.</p>
+    </div>
+  </header>
+
+  <section>
+    <h2>KNStandup là gì?</h2>
+    <p>KNStandup nhắc bạn đứng dậy sau mỗi khoảng thời gian ngồi (mặc định 60 phút), chỉ trong khung giờ và những ngày bạn chọn. Bấm <strong>BẮT ĐẦU</strong> để vận động vài phút cùng Đậu, chú đậu xanh đồng hành, rồi xem lại thói quen của mình trong mục Thống kê.</p>
+    <p class="muted">Không cần tài khoản, không quảng cáo, không thu thập dữ liệu. Ứng dụng hoạt động hoàn toàn ngoại tuyến.</p>
+  </section>
+
+  <section>
+    <h2>Câu hỏi thường gặp</h2>
+
+    <h3>Tôi không nhận được thông báo nhắc nhở</h3>
+    <p>Mở <em>Cài đặt iPhone → Thông báo → KNStandup</em> và bật <em>Cho phép thông báo</em>. Kiểm tra thêm: nhắc nhở đang bật trong ứng dụng, giờ hiện tại nằm trong khung giờ hoạt động, và bạn không đang tạm dừng nhắc nhở. Mục <em>Cài đặt → Thông báo → Lịch nhắc sắp tới</em> trong ứng dụng cho biết chính xác các lần nhắc đã được lên lịch.</p>
+
+    <h3>Thông báo đến nhưng không có tiếng</h3>
+    <p>Khi iPhone đang ở chế độ im lặng hoặc bật Tập trung (Focus), iOS không phát tiếng thông báo. Bạn có thể chọn tiếng nhắc trong <em>Cài đặt → Âm thanh nhắc nhở</em>; chạm vào từng dòng để nghe thử.</p>
+
+    <h3>Tôi có cần mở ứng dụng thường xuyên không?</h3>
+    <p>Không bắt buộc. Nhắc nhở vẫn đến khi ứng dụng đã đóng, kể cả sau khi khởi động lại iPhone. Vì iOS chỉ cho phép đặt trước tối đa 64 thông báo, KNStandup lên lịch theo từng đợt và tự bổ sung mỗi khi bạn mở ứng dụng hoặc tương tác với thông báo.</p>
+
+    <h3>Kết thúc phiên sớm có được tính không?</h3>
+    <p>Có. Mỗi phiên kéo dài từ 15 giây trở lên đều được tính là một lần đứng dậy, và thời gian đã vận động được cộng vào tổng. Mục Thống kê có thêm cột <em>Đứng đủ</em> cho những phiên chạy hết thời lượng đã đặt.</p>
+
+    <h3>Tôi muốn nghỉ trưa, không nhắc giữa trưa được không?</h3>
+    <p>Được. Trong <em>Cài đặt → Khung giờ hoạt động</em>, chọn <em>Sáng &amp; chiều</em> (8h–12h và 13h–17h) hoặc <em>Tùy chỉnh</em> để tự đặt tối đa 4 khung giờ mỗi ngày. Giữa các khung giờ sẽ không có nhắc nhở.</p>
+
+    <h3>Dữ liệu của tôi được lưu ở đâu?</h3>
+    <p>Chỉ trên iPhone của bạn. Xóa ứng dụng sẽ xóa toàn bộ dữ liệu. Bạn cũng có thể xóa lịch sử trong <em>Cài đặt → Xóa lịch sử vận động</em>. Xem thêm <a href="privacy.html">Chính sách quyền riêng tư</a>.</p>
+  </section>
+
+  <section class="contact">
+    <h2>Liên hệ hỗ trợ</h2>
+    <p>Gửi câu hỏi hoặc góp ý tới <a href="mailto:cayxanh158@gmail.com">cayxanh158@gmail.com</a>. Vui lòng ghi kèm phiên bản iOS và mô tả vấn đề bạn gặp.</p>
+  </section>
+
+  <footer>© 2026 Que Pham Thi · <a href="privacy.html">Quyền riêng tư</a></footer>
+</main>
+</body>
+</html>
